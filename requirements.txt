@@ -1,0 +1,4 @@
+mss>=10,<11
+numpy>=2,<3
+pillow>=11
+pywin32>=306
